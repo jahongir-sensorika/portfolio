@@ -1,0 +1,16 @@
+<svg width="498" height="571" viewBox="0 0 498 571" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_d_3_50)">
+<rect x="40" y="36" width="418" height="491" rx="20" fill="#FFF5ED"/>
+</g>
+<defs>
+<filter id="filter0_d_3_50" x="0" y="0" width="498" height="571" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="20"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.831373 0 0 0 0 0.666667 0 0 0 0 0.541176 0 0 0 0.5 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_3_50"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_3_50" result="shape"/>
+</filter>
+</defs>
+</svg>
